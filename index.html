@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    alert("Nice try! No source code for you.");
+    window.location.href = "images/cat.png"; 
+  });
+  document.onkeydown = function(e) {
+    if (
+      e.keyCode == 123 || 
+      (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) || 
+      (e.ctrlKey && e.shiftKey && e.keyCode == 'C'.charCodeAt(0)) || 
+      (e.ctrlKey && e.shiftKey && e.keyCode == 'J'.charCodeAt(0)) || 
+      (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0))   
+    ) {
+      alert("Keyboard shortcuts are disabled here!");
+      return false;
+    }
+  };
+  setInterval(function() {
+    debugger;
+  }, 100);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP&eacute;rez — Portfolio</title>
+    <meta name="description" content="Compression is a free kinetic portfolio HTML CSS template with CSS-only expanding panels, industrial dark theme, and modal popups.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mp1-style.css">
+   
+    <link href="images/favicon.png" rel="icon">
+    <link href="images/apple-touch-icon.png" rel="apple-touch-icon">
+<!--
+MPerez 2026.
+-->
+</head>
+<body>
+
+    <!-- Global Header -->
+    <header class="global-header">
+        <a href="#" class="logo">MP&eacute;rez<span>—</span>Portfolio</a>
+        <nav class="nav">
+            <a href="#mfg">MFG</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- The Track -->
+    <main class="track" role="region" aria-label="Portfolio Projects">
+
+        <!-- Panel 01 -->
+        <article class="panel">
+            <div class="panel__bg">
+                <img src="images/tm-620-com-01.jpg"
+                     alt="Modern architectural facade with geometric concrete forms"
+                     loading="eager">
+            </div>
+            <span class="panel__index">01 / 05</span>
+            <h2 class="spine">CV</h2>
+            <div class="details">
+                <p class="details__category">Job Experiences</p>
+                <h3 class="details__title">Curriculum<br>Vitae</h3>
+                <div class="details__meta">
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Name</span>
+                        <span class="details__meta-value">Miguel</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Inicial</span>
+                        <span class="details__meta-value">E.</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Last Name</span>
+                        <span class="details__meta-value">P&eacute;rez</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Mother's Last Name</span>
+                        <span class="details__meta-value">Vel&aacute;zquez</span>
+                    </div>
+                </div>
+                <p class="details__description">Compendium of work experiences in different industries including academic level.</p>
+                <a href="https://mperez2024.github.io/mcv1/"target="_blank" class="btn-view">
+                    View Web
+                    <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+
+        <!-- Panel 02 -->
+        <article class="panel">
+            <div class="panel__bg">
+                <img src="images/tm-620-com-02.jpg"
+                     alt="Modern office interior with dramatic lighting and clean lines"
+                     loading="lazy">
+            </div>
+            <span class="panel__index">02 / 05</span>
+            <h2 class="spine">L&L</h2>
+            <div class="details">
+                <p class="details__category">Second Amendment</p>
+                <h3 class="details__title">"Locked and<br>Loaded"</h3>
+                <div class="details__meta">
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Local</span>
+                        <span class="details__meta-value">AAA Armory</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Year</span>
+                        <span class="details__meta-value">2016</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Location</span>
+                        <span class="details__meta-value">San Juan PR.</span>
+                    </div>
+                </div>
+                <p class="details__description">Tests of various firearms and calibers, and a conclusion regarding the best weapons used.</p>
+                <a href="https://mperez2024.github.io/lnl/" target="_blank"class="btn-view">
+                    View Web
+                    <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+
+        <!-- Panel 03 -->
+        <article class="panel">
+            <div class="panel__bg">
+                <img src="images/tm-620-com-03.jpg"
+                     alt="Misty mountain lake landscape with reflections"
+                     loading="lazy">
+            </div>
+            <span class="panel__index">03 / 05</span>
+            <h2 class="spine">FK8</h2>
+            <div class="details">
+                <p class="details__category">Speed ​​and Performance</p>
+                <h3 class="details__title"><img src="images/r.png" width="230" height="75" alt="" /></h3>
+                <div class="details__meta">
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Plataform</span>
+                        <span class="details__meta-value">Honda Civic</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Year</span>
+                        <span class="details__meta-value">2021</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Model</span>
+                        <span class="details__meta-value">TYPE R</span>
+                    </div>
+                </div>
+                <p class="details__description">Presentation of acceleration events and competitions at Salinas Speedway, Puerto Rico. 2025.</p>
+                <a href="https://mperez2024.github.io/typer/" target="_blank" class="btn-view">
+                    View Web
+                    <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+
+        <!-- Panel 04 -->
+        <article class="panel">
+            <div class="panel__bg">
+                <img src="images/tm-620-com-04.jpg"
+                     alt="Abstract digital art with flowing light trails"
+                     loading="lazy">
+            </div>
+            <span class="panel__index">04 / 05</span>
+            <h2 class="spine">G-19</h2>
+            <div class="details">
+                <p class="details__category">Sport Shooting</p>
+                <h3 class="details__title">Target<br>Shooting</h3>
+                <div class="details__meta">
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Brand</span>
+                        <span class="details__meta-value">Glock</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Model</span>
+                        <span class="details__meta-value">19</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Caliber</span>
+                        <span class="details__meta-value">9mm ACP</span>
+                    </div>
+                </div>
+                <p class="details__description">Fine-tuning sights and target practice at AAA Armory in San Juan, PR.</p>
+                <a href="images/g1.mp4"target="_blank" class="btn-view">
+                    MP4 Media
+                    <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+
+        <!-- Panel 05 -->
+        <article class="panel">
+            <div class="panel__bg">
+                <img src="images/tm-620-com-05.jpg"
+                     alt="Minimalist urban architecture with geometric patterns"
+                     loading="lazy">
+            </div>
+            <span class="panel__index">05 / 05</span>
+            <h2 class="spine">AR-15</h2>
+            <div class="details">
+                <p class="details__category">Armalite Rifle</p>
+                <h3 class="details__title">MEPV<br>Marksmanship</h3>
+                <div class="details__meta">
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Brand</span>
+                        <span class="details__meta-value">Ruger</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Plataform</span>
+                        <span class="details__meta-value">AR-15</span>
+                    </div>
+                    <div class="details__meta-item">
+                        <span class="details__meta-label">Caliber</span>
+                        <span class="details__meta-value">5.56 NATO</span>
+                    </div>
+                </div>
+                <p class="details__description">Precision practice at Ponce de Leon Gun Shop in San Juan, PR.</p>
+                <a href="images/ar15.mp4"target="_blank" class="btn-view">
+                    MP4 Media
+                    <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+        <p class="footer__credit">Design: <a href="https://mperez2024.github.io/web2logic/" target="_blank" rel="nofollow">Web<sup>2</sup>Logic</a> Copyright &copy; <span id="year"></span>. 
+		        <script>
+		        document.getElementById("year").textContent = new Date().getFullYear();
+		        </script>
+</p>
+        <p class="footer__scroll-hint"><script>
+          const now = new Date();
+          const daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+          const dayName = daysOfWeek[now.getDay()];
+          const months = [
+            "January", "February", "March", "April", "May", "June",
+            "July", "August", "September", "October", "November", "December"
+          ];
+          const monthName = months[now.getMonth()];
+          const day = now.getDate();
+          const year = now.getFullYear();
+
+          document.write(dayName + ", " + monthName + " " + day + ", " + year + ".");
+        </script></p>
+    </footer>
+
+    <!-- ===========================================
+         MODALS — CSS-only via :target
+         =========================================== -->
+
+    <!-- Work Modal -->
+    <div id="mfg" class="modal-overlay">
+        <a href="#" class="modal__close" aria-label="Close">&times;</a>
+        <div class="modal__content">
+            <p class="modal__label">MFG Process</p>
+            <h2 class="modal__heading">Manufacturing<br>Skills</h2>
+            <p class="modal__text">Hands-on manufacturing and automation specialist skilled in high-speed production line operation, electromechanical troubleshooting, PLC/HMI interface monitoring, and quality inspection.</p>
+            <hr class="modal__divider">
+            <ul class="modal__project-list">
+                <li>
+                    <span class="modal__project-name">Automation & Controls</span>
+                    <span class="modal__project-year">PLC/HMI monitoring, SCADA</span>
+                </li>
+                <li>
+                    <span class="modal__project-name">Pharma Manufacturing (cGMP)</span>
+                    <span class="modal__project-year">Line setup and changeover</span>
+                </li>
+                <li>
+                    <span class="modal__project-name">Quality & Compliance</span>
+                    <span class="modal__project-year">Integrity, CAPA & QA collaboration</span>
+                </li>
+                <li>
+                    <span class="modal__project-name">Technical Diagnostics</span>
+                    <span class="modal__project-year">Multimeter (DMM) & oscilloscope testing</span>
+                </li>
+                <li>
+                    <span class="modal__project-name">OSHA PPE</span>
+                    <span class="modal__project-year">SCBA, PAPR, Racal suit</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="about" class="modal-overlay">
+        <a href="#" class="modal__close" aria-label="Close">&times;</a>
+        <div class="modal__content">
+            <p class="modal__label">Profile</p>
+            <h2 class="modal__heading">About<br>Miguel P&eacute;rez</h2>
+            <p class="modal__text"><strong>Technology:</strong> Systems-minded Information Technology, Digital Electronics, and Cybersecurity Professional holding a Master’s degree in Information Technology. Proven track record bridging physical hardware diagnostics, automated industrial systems, enterprise infrastructure, and defensive security.</p>
+            <p class="modal__text">Cross-disciplinary technologist combining board-level electronics troubleshooting, enterprise systems administration, and cybersecurity architecture. Skilled in root-cause diagnostics, Zero Trust principles, endpoint defense (EDR/XDR), quantitative risk management, and automation—delivering high-availability infrastructure from silicon to cloud.</p>
+            <hr class="modal__divider">
+            <p class="modal__text"><strong>Automation and Manufacturing</strong><br>Detail-driven Automation Technician and Pharmaceutical Operator experienced in operating, troubleshooting, and maintaining automated manufacturing systems within strictly regulated cGMP environments.</p>
+            <hr class="modal__divider">
+            <p class="modal__text">Combines hands-on diagnostics across sensors, control panels, and legacy computerized equipment with disciplined SOP adherence, incoming component inspection, and Quality Assurance collaboration. Committed to maximizing line uptime, safeguarding product quality, and maintaining audit-ready documentation under FDA and 21 CFR Part 11 standards.</p>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact" class="modal-overlay">
+        <a href="#" class="modal__close" aria-label="Close">&times;</a>
+        <div class="modal__content">
+            <p class="modal__label">Connect</p>
+            <h2 class="modal__heading">Get In<br>Touch</h2>
+            <p class="modal__text"><div style="width: 80%; margin: 0 auto; border: 1px solid #DFFF00; border-radius: 12px; padding: 8px; background: transparent; box-sizing: border-box;">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d693.4367205868757!2d-66.06006209508857!3d18.406814921956776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses-419!2spr!4v1789149920753!5m2!1ses-419!2spr"
+    width="100%"
+    height="250"
+    style="border: 0; border-radius: 8px; display: block;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin">
+  </iframe></p>
+            <hr class="modal__divider">
+            <div class="modal__contact-grid">
+                <div class="modal__contact-item">
+                    <p class="modal__contact-label">Email</p>
+                    <p class="modal__contact-value"><a href="mailto:mepv2015@hotmail.com">mepv2015@hotmail.com</a></p>
+                </div>
+                <div class="modal__contact-item">
+                    <p class="modal__contact-label">Phone</p>
+                    <p class="modal__contact-value"><a href="tel:+1 (939) 220-1491">+1 (939) 220-1491</a></p>
+                </div>
+                <div class="modal__contact-item">
+                    <p class="modal__contact-label">Web URL</p>
+                    <p class="modal__contact-value"><a href="https://mperez2024.github.io/web2logic/"target="_blank">Web<sup>2</sup>Logic</a></p>
+                </div>
+                <div class="modal__contact-item">
+                    <p class="modal__contact-label">Location</p>
+                    <p class="modal__contact-value">San Juan, PR. 00926</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="mp1-script.js"></script>
+</body>
+</html>
